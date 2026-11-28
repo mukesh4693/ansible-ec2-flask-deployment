@@ -1,11 +1,5 @@
 # AWS EC2 Configuration Management & Flask Application Deployment Using Ansible
 
-![AWS](https://img.shields.io/badge/AWS-EC2-orange?logo=amazonaws)
-![Ansible](https://img.shields.io/badge/Automation-Ansible-red?logo=ansible)
-![Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu)
-![Python](https://img.shields.io/badge/Backend-Python-3776AB?logo=python)
-![Flask](https://img.shields.io/badge/Framework-Flask-black?logo=flask)
-![Nginx](https://img.shields.io/badge/Web_Server-Nginx-009639?logo=nginx)
 
 ## 📌 Project Overview
 

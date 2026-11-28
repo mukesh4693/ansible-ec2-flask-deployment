@@ -1,4 +1,4 @@
-# AWS EC2 Configuration Management & Flask Application Deployment Using Ansible
+# 🚀 AWS EC2 2-Tier Web Application Deployment & Configuration Management Using Ansible
 
 
 ## 📌 Project Overview

@@ -66,41 +66,32 @@ The infrastructure consists of one Ansible Control Node and two managed EC2 inst
 ```text
 ansible-ec2-deployment/
 │
+├── README.md
+├── ansible.cfg
+│
+├── app/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── static/
+│   │   └── css/
+│   │       └── style.css
+│   └── templates/
+│       └── index.html
+│
 ├── inventory/
 │   └── hosts.ini
 │
 ├── roles/
-│   ├── common/
-│   │   └── tasks/
-│   │       └── main.yml
-│   │
-│   ├── python/
-│   │   └── tasks/
-│   │       └── main.yml
-│   │
-│   ├── flask/
-│   │   ├── tasks/
-│   │   │   └── main.yml
-│   │   ├── templates/
-│   │   │   └── app.service.j2
-│   │   └── files/
-│   │
-│   └── nginx/
+│   └── web/
+│       ├── handlers/
+│       │   └── main.yml
 │       ├── tasks/
 │       │   └── main.yml
 │       └── templates/
-│           └── flask.conf.j2
+│           ├── flaskapp.service.j2
+│           └── nginx.conf.j2
 │
-├── app/
-│   ├── app.py
-│   └── requirements.txt
-│
-├── playbooks/
-│   └── deploy.yml
-│
-├── ansible.cfg
-│
-└── README.md
+└── site.yml
 ```
 
 *Note: Adjust the directory structure to match your actual repository.*
@@ -334,9 +325,11 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Author
 
-**DevOps & Cloud Engineering Project**
+Mukesh
 
-Built to gain hands-on experience with AWS, Ansible, Linux administration, and automated application deployment.
+Computer Science Engineering Student | Cloud & DevOps Enthusiast
+
+Interested in AWS, DevOps, Infrastructure as Code, and Cloud Automation.
 
 ---
 

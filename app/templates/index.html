@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CloudOps | Deployment Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <span>Cloud<span class="highlight">Ops</span></span>
+        </div>
+
+        <div class="nav-right">
+            <span class="nav-label">AWS EC2 Environment</span>
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                Operational
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    ANSIBLE AUTOMATED DEPLOYMENT
+                </div>
+
+                <h1>
+                    Infrastructure<br>
+                    <span>Under Control.</span>
+                </h1>
+
+                <p>
+                    Your application is successfully deployed and running
+                    on AWS EC2 instances using Ansible automation.
+                </p>
+
+                <a href="#server" class="primary-btn">
+                    Explore Server Details
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="server-illustration">
+                    <div class="server-light"></div>
+                    <div class="server-line"></div>
+                    <div class="server-line"></div>
+                    <div class="server-line"></div>
+                    <div class="server-check">✓</div>
+                </div>
+
+                <div class="floating-label">
+                    <span class="status-dot"></span>
+                    Deployment Successful
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">OVERVIEW</span>
+                    <h2>Application Status</h2>
+                </div>
+                <span class="live-label">● LIVE STATUS</span>
+            </div>
+
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <div class="metric-icon purple">⌘</div>
+                    <p>Application</p>
+                    <h3>Flask</h3>
+                    <span class="metric-caption">Python Web Framework</span>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon green">✓</div>
+                    <p>Deployment</p>
+                    <h3 class="success-text">Successful</h3>
+                    <span class="metric-caption">Ansible Automation</span>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon blue">▣</div>
+                    <p>Web Server</p>
+                    <h3>Nginx</h3>
+                    <span class="metric-caption">Reverse Proxy Active</span>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon orange">◈</div>
+                    <p>Infrastructure</p>
+                    <h3>AWS EC2</h3>
+                    <span class="metric-caption">Ubuntu Environment</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Server Details -->
+        <section class="section" id="server">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">INFRASTRUCTURE</span>
+                    <h2>Server Information</h2>
+                </div>
+            </div>
+
+            <div class="server-card">
+
+                <div class="server-card-header">
+                    <div class="server-title">
+                        <div class="server-icon">▣</div>
+                        <div>
+                            <h3>EC2 Managed Instance</h3>
+                            <p>Managed through Ansible Control Node</p>
+                        </div>
+                    </div>
+
+                    <span class="status-pill">
+                        <span class="status-dot"></span>
+                        Running
+                    </span>
+                </div>
+
+                <div class="server-details">
+
+                    <div class="detail-item">
+                        <span>HOSTNAME</span>
+                        <strong>{{ hostname }}</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>APPLICATION</span>
+                        <strong>Flask Web App</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>OPERATING SYSTEM</span>
+                        <strong>Ubuntu Linux</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>DEPLOYMENT TOOL</span>
+                        <strong>Ansible</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>WEB SERVER</span>
+                        <strong>Nginx</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>SERVER TIME</span>
+                        <strong>{{ server_time }}</strong>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technology Stack -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">TECHNOLOGY</span>
+                    <h2>Technology Stack</h2>
+                </div>
+            </div>
+
+            <div class="tech-grid">
+
+                <div class="tech-card">
+                    <span class="tech-symbol">A</span>
+                    <h3>Ansible</h3>
+                    <p>Configuration Management</p>
+                </div>
+
+                <div class="tech-card">
+                    <span class="tech-symbol">AWS</span>
+                    <h3>Amazon EC2</h3>
+                    <p>Cloud Infrastructure</p>
+                </div>
+
+                <div class="tech-card">
+                    <span class="tech-symbol">Py</span>
+                    <h3>Python Flask</h3>
+                    <p>Backend Application</p>
+                </div>
+
+                <div class="tech-card">
+                    <span class="tech-symbol">N</span>
+                    <h3>Nginx</h3>
+                    <p>Web Server</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="brand">
+                <div class="brand-icon">C</div>
+                <span>Cloud<span class="highlight">Ops</span></span>
+            </div>
+
+            <p>Built with AWS EC2, Ansible & Python Flask</p>
+
+            <span class="footer-status">
+                <span class="status-dot"></span>
+                All systems operational
+            </span>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
+

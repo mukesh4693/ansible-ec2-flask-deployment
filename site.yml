@@ -1,0 +1,7 @@
+---
+- name: Configure EC2 and deploy Flask application
+  hosts: webservers
+  become: yes
+
+  roles:
+    - web
